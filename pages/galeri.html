@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Specific styles for Galeri page */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            justify-items: center;
+        }
+
+        .gallery-item {
+            background: var(--card-background);
+            border: 1px solid var(--card-border);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            text-align: left; /* Align text inside card */
+            width: 100%;
+            max-width: 350px;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 35px 0 rgba(0, 0, 0, 0.45);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .gallery-info {
+            padding: 20px;
+        }
+
+        .gallery-info h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            color: var(--text-light);
+        }
+
+        .gallery-info p {
+            font-size: 0.95em;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        @media (max-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: 1fr; /* Single column on small screens */
+            }
+            .gallery-item {
+                max-width: 90%; /* Adjust width for mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="../index.html" class="logo">X PPLG 1</a>
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="struktur.html">Struktur Kelas</a></li>
+                <li><a href="siswa.html">Siswa</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="tugas.html">Tugas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="galeri-kelas">
+        <div class="container">
+            <h1 class="section-title">Galeri Kelas</h1>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="../assets/images/kegiatan-1.jpeg" alt="Foto Kelas Bersama">
+                    <div class="gallery-info">
+                        <h3>Momen Kebersamaan</h3>
+                        <p>Foto kelas saat hari pertama pembelajaran.</p>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 X PPLG 1. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

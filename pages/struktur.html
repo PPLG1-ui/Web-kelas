@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Kelas</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Specific styles for Struktur Kelas page */
+        .organization-chart {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+            width: 100%;
+        }
+
+        .role-group {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            width: 100%;
+        }
+
+        .role-card {
+            background: var(--card-background);
+            border: 1px solid var(--card-border);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px;
+            width: 280px; /* Fixed width for consistency */
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+
+        .role-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 35px 0 rgba(0, 0, 0, 0.45);
+        }
+
+        .role-card h3 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+            color: var(--text-light);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .role-card p {
+            font-size: 1.1em;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .connector {
+            width: 2px;
+            background-color: rgba(255, 255, 255, 0.5);
+            height: 50px;
+            margin: 0 auto;
+        }
+
+        .horizontal-connector {
+            width: 80%;
+            height: 2px;
+            background-color: rgba(255, 255, 255, 0.5);
+            margin: 0 auto 20px auto;
+        }
+
+        @media (max-width: 768px) {
+            .role-group {
+                flex-direction: column;
+                align-items: center;
+            }
+            .role-card {
+                width: 90%; /* Adjust width for mobile */
+            }
+            .connector, .horizontal-connector {
+                display: none; /* Hide connectors on mobile for simpler view */
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="../index.html" class="logo">X PPLG 1</a>
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="struktur.html">Struktur Kelas</a></li>
+                <li><a href="siswa.html">Siswa</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="tugas.html">Tugas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="struktur-kelas">
+        <div class="container">
+            <h1 class="section-title">Struktur Organisasi Kelas</h1>
+
+            <div class="organization-chart">
+                <div class="role-group">
+                    <div class="role-card">
+                        <h3>Ketua Kelas</h3>
+                        <p>Muhammad Rizki Maulana</p>
+                    </div>
+                </div>
+
+                <div class="connector"></div>
+                <div class="horizontal-connector"></div>
+
+                <div class="role-group">
+                    <div class="role-card">
+                        <h3>Wakil Ketua</h3>
+                        <p>Septiani Ananda</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Sekretaris I</h3>
+                        <p>Davina</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Sekretaris II</h3>
+                        <p>Fadilah</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Bendahara I</h3>
+                        <p>Salwatun</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Bendahara II</h3>
+                        <p>Namira</p>
+                    </div>
+                </div>
+
+                <div class="connector"></div>
+                <div class="horizontal-connector"></div>
+
+                <div class="role-group">
+                    <div class="role-card">
+                        <h3>Seksi Kebersihan I</h3>
+                        <p>Ba'san Ibrahim</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Seksi Kebersihan II</h3>
+                        <p>Galuh</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Seksi Keamanan I</h3>
+                        <p>Abdad</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Seksi Keamanan II</h3>
+                        <p>Rafiqi</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Seksi Keagamaan I</h3>
+                        <p>Malik</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Seksi Keagamaan II</h3>
+                        <p>Dhara</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 X PPLG 1. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

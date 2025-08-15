@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Siswa</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Specific styles for Siswa page */
+        .student-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            justify-items: center;
+        }
+
+        .student-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            background: var(--card-background);
+            border: 1px solid var(--card-border);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            width: 100%;
+            max-width: 220px;
+        }
+
+        .student-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 35px 0 rgba(0, 0, 0, 0.45);
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #FF7F50, #FF6347);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3em;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            border: 3px solid rgba(255, 255, 255, 0.7);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .student-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 5px;
+            color: var(--text-light);
+        }
+
+        .student-card p {
+            font-size: 1em;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        @media (max-width: 600px) {
+            .student-grid {
+                grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+                gap: 20px;
+            }
+            .avatar {
+                width: 80px;
+                height: 80px;
+                font-size: 2.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="../index.html" class="logo">X PPLG 1</a>
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="struktur.html">Struktur Kelas</a></li>
+                <li><a href="siswa.html">Siswa</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="tugas.html">Tugas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="daftar-siswa">
+        <div class="container">
+            <h1 class="section-title">Daftar Siswa</h1>
+
+            <div class="student-grid">
+                <div class="student-card">
+                    <div class="avatar">A</div>
+                    <h3>ABDAD</h3>
+                    <p>SEKSI KEAMANAN I</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">A</div>
+                    <h3>ACHMAD KHADAFFI</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">A</div>
+                    <h3>AKBAR</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">A</div>
+                    <h3>ALDENTRA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">A</div>
+                    <h3>ANGELISKA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">A</div>
+                    <h3>ARDILLA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">A</div>
+                    <h3>ATTARIQ</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">B</div>
+                    <h3>BA'SAN</h3>
+                    <p>SEKSI KEBERSIHAN I</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">C</div>
+                    <h3>CALVIN TAMPAN</h3>
+                    <p>KINGSS👑🔥</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">D</div>
+                    <h3>DAHLIA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">D</div>
+                    <h3>DAVINA</h3>
+                    <p>SEKRETARIS I</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">D</div>
+                    <h3>DHARA</h3>
+                    <p>SEKSI KEAGAMAAN II</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">D</div>
+                    <h3>DZAKIA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">F</div>
+                    <h3>FARDAN</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">G</div>
+                    <h3>GALUH</h3>
+                    <p>SEKSI KEBERSIHAN II</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">H</div>
+                    <h3>HABIB</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">I</div>
+                    <h3>INDAH</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">K</div>
+                    <h3>KARIM</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">K</div>
+                    <h3>KINAR</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>MHAEKAL</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>MAULANA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>M.FACHRI</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>M.RIZKY M</h3>
+                    <p>KETUA KELAS</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>M.ARSYAVIN</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>M.DEVARA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>M.IMAM M</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>M.NUR RIKY</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">M</div>
+                    <h3>M.RIZKI M</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">N</div>
+                    <h3>NAMIRA</h3>
+                    <p>BENDAHARA II</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">N</div>
+                    <h3>NOVIA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">N</div>
+                    <h3>NUR RIZKY M</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">P</div>
+                    <h3>PUTRA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">R</div>
+                    <h3>RAFIQI</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">R</div>
+                    <h3>RAHMA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">R</div>
+                    <h3>RAKHMAN</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">R</div>
+                    <h3>RIDHO</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">R</div>
+                    <h3>REVAN</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">R</div>
+                    <h3>REZQIA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">R</div>
+                    <h3>RUBILIO</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">S</div>
+                    <h3>SEPTIANI</h3>
+                    <p>WAKIL KETUA KELAS</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">S</div>
+                    <h3>SITI NUR F</h3>
+                    <p>SEKRETARIS II</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">S</div>
+                    <h3>SITI SALWATUN</h3>
+                    <p>BENDAHARA I</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">S</div>
+                    <h3>SYAKILA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">T</div>
+                    <h3>TISYA</h3>
+                    <p>SISWA</p>
+                </div>
+                <div class="student-card">
+                    <div class="avatar">U</div>
+                    <h3>UMU TOYYIBAH</h3>
+                    <p>SISWA</p>
+                </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 X PPLG 1. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
